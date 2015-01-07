@@ -66,6 +66,19 @@ Python의 경우 Django 스택을 참고하세요.
 
 > [Django Project](http://www.fullstackpython.com/django.html)
 
+## 웹 상에서 프로그래밍을 배워봅시다
+웹 상에서 프로그래밍 강의/강좌를 제공하는 사이트는 예전에도 많았습니다. 하지만 요즘에는 단순한 단방향의 강의가 아닌 인터렉티브한 학습 코스도 만들어져 서비스되고 있습니다. 웹 상에서 프로그래밍을 배울 수 있는 사이트 주소를 모아봤습니다.
+
+### 한국어
+- 생활코딩 http://opentutorials.org/course/1 웹 서비스 개발에서부터 프로젝트 관리 방법까지 포괄적인 강의를 무료로 제공합니다.
+- PHP 강좌 http://phpheaven.tistory.com/12 PHP에 대한 강좌입니다.
+
+### 영어
+- https://www.codeschool.com/ 다양한 프로그래밍 언어와 프레임워크에 대한 유료 강의를 제공합니다. 주로 웹 분야의 강의가 제공됩니다. 몇몇 강의는 무료입니다.
+ - https://www.codeschool.com/account/courses/try-git Git에 대한 인터렉티브 튜토리얼을 제공합니다.
+
+## Model-View-Controller :: 웹 서비스에 사용되는 디자인 패턴
+
 ## 프론트엔드 패키지 관리자 : Bower
 [Bower](http://bower.io/)는 Node.js 기반의 프론트엔드 패키지 관리 프로그램입니다. 프레임워크, 라이브러리, 에셋, 유틸 등 여러가지 기술이 모여서 하나의 웹 사이트를 구성하는데, Bower는 이러한 패키지를 설치, 업데이트, 삭제 등 관리를 한 곳에서 할 수 있게끔 설계된 프로그램입니다.
 
@@ -73,3 +86,6 @@ Python의 경우 Django 스택을 참고하세요.
 > [Bower 홈페이지](http://bower.io/)
 >
 > [Bower : 웹 프론트엔드 패키지 관리자](http://blog.outsider.ne.kr/933)
+
+## 많이 쓰이는 프론트엔드 프레임워크들
+다음은 최근 많이 쓰이는 오픈소스 프론트엔드 프레임워크 목록입니다.
