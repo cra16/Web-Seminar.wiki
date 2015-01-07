@@ -1,6 +1,6 @@
-# 세미나 :: 웹을 지탱하는 기술
+# 웹을 지탱하는 기술 세미나 참고 문서
 ## 개요
-이 세미나는 웹 서비스를 개발하기 위해 필요한 기반 지식과 정보, 그리고 자료를 제공합니다.
+이 문서는 웹 서비스를 개발할 때 필요한 기반 배경 지식과 정보, 그리고 참고 자료를 제공합니다.
 
 ## 아마존 웹 서비스(Amazon Web Service)
 AWS는 구글 클라우드 플랫폼, 마이크로소프트 애저와 함께 모던 웹 서비스 개발에 많이 사용되는 클라우드 인프라 서비스([IaaS](https://github.com/cra16/overcast/wiki/IaaS))입니다.
@@ -20,8 +20,31 @@ AWS를 사용하면 미리 만들어져 있는 수 많은 시스템 이미지를
 클라우드 컴퓨팅에 대한 정보는 다음 문서를 참고해주세요.
 > [Cloud Computing](https://github.com/cra16/overcast/wiki/Cloud-Computing)
 
-## 스택(Stack)
-하나의 서비스를 완성하기 위해 여러 종류의 언어, 기술, 프레임워크, 라이브러리를 합친 형태를 스택이라고 합니다. 보통 하나의 웹 서비스는 다음과 같은 구성을 가집니다.
+## Linux
+리눅스 운영체제는 오픈소스, 범용성 등의 특성 때문에 서버용 운영체제로 많이 사용됩니다. 리눅스는 오픈소스이기 때문에 여러 종류의 배포판(distro)이 존재합니다. 많이 쓰이는 서버용 배포판은 다음과 같습니다.
+
+- [Ubuntu](http://www.ubuntu.com/)
+- [CentOS](http://centos.org/)
+- [Debian](https://www.debian.org/index.en.html)
+- [RHEL](http://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)
+- [SUSE Enterprise Linux](https://www.suse.com/)
+
+다음은 위 운영체제에 대한 구글 트렌드 비교 차트입니다.
+![Google 트렌드 통계](http://i.imgur.com/NFvjkMI.png)
+웹 상에서는 Ubuntu에 대한 관심이 다른 운영체제에 비해 매우 높을 것을 알 수 있습니다. 이는 즉 웹 상에서 Ubuntu에 대한 정보가 다른 리눅스보다 많다는 것을 의미합니다. CentOS도 서버용으로 쓰기에 좋은 운영체제이지만(i7이 현재 CentOS를 사용합니다), Ubuntu가 입문용으로 더 적합합니다.
+
+### 리눅스 명령어
+요즘 출시되는 리눅스 배포판은 대개 Graphical User Interface(GUI, 그래픽 사용자 인터페이스)를 가지고 출시됩니다. 그러나 개발용으로 사용하려면 결국 Command Line Interface(CLI, 명령줄 인터페이스)에서 리눅스를 다룰줄 알아야 합니다. 처음에는 적응하기 다소 어려울 수 있지만 명령어 치트 시트를 참고해서 사용하다 보면 금세 익혀서 사용할 수 있습니다.
+
+> [Unix/Linux Command Reference](http://files.fosswire.com/2007/08/fwunixref.pdf)
+
+또한 CLI에서 사용하는 텍스트 에디터인 vi의 치트 시트도 첨부합니다.
+> [Vi/Vim 단축키 모음](https://kldp.org/files/vi-vim-cheat-sheet-ko.png)
+
+개발자라면 리눅스는 반드시 다룰줄 알아야 합니다(마이크로소프트에 입사하지 않는 이상... 하지만 요즘은 마소에서도 리눅스에 투자 많이합니다). 복잡해 보이더라도 충분한 시간을 들여 천천히 배운다면 나중에 반드시 유용히 쓸 때가 올 것입니다.
+
+## Stack
+하나의 서비스를 완성하기 위해 여러 종류의 언어, 기술, 프레임워크, 라이브러리를 합친 형태를 Stack(스택)이라고 합니다. 보통 하나의 웹 서비스는 다음과 같은 구성을 가집니다.
 
 - 서버의 운영체제
 - Server-side 언어
