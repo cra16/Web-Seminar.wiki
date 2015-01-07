@@ -40,7 +40,13 @@ PHP의 경우 많이 쓰이는 XAMPP 스택을 참고하세요.
 
 Python의 경우 Django 스택을 참고하세요.
 > [Django 스택](http://www.fullstackpython.com/django.html)
+
 > [Django Project](http://www.fullstackpython.com/django.html)
 
 ## 프론트엔드 패키지 관리자 : Bower
-[Bower](http://bower.io/)는 Node.js 기반의 프론트엔드 패키지 관리 프로그램입니다. 프레임워크, 라이브러리, 에셋, 유틸 등 여러가지 기술이 모여서 하나의 웹 사이트를 구성하는데, Bower는 이러한 패키지를 설치, 업데이트, 삭제 등 관리할 때 도움을 주는 
+[Bower](http://bower.io/)는 Node.js 기반의 프론트엔드 패키지 관리 프로그램입니다. 프레임워크, 라이브러리, 에셋, 유틸 등 여러가지 기술이 모여서 하나의 웹 사이트를 구성하는데, Bower는 이러한 패키지를 설치, 업데이트, 삭제 등 관리를 한 곳에서 할 수 있게끔 설계된 프로그램입니다.
+
+다음 링크에서 Bower에 대해 알아보세요.
+> [Bower 홈페이지](http://bower.io/)
+>
+> [Bower : 웹 프론트엔드 패키지 관리자](http://blog.outsider.ne.kr/933)
