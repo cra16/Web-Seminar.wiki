@@ -73,6 +73,8 @@ Python의 경우 Django 스택을 참고하세요.
 - 생활코딩 http://opentutorials.org/course/1 웹 서비스 개발에서부터 프로젝트 관리 방법까지 포괄적인 강의를 무료로 제공합니다. 웹 서비스를 배우고 싶다면 여기부터 둘러보세요.
 - PHP 강좌 http://phpheaven.tistory.com/12 PHP에 대한 무료 강좌입니다. 기본 개념과 간단한 예제를 따라 만드는 형식으로 진행됩니다.
 - 운영체제 강좌 http://snui.snu.ac.kr/ocw/index.php?mode=view&id=623#class_room-tab 서울대 평생교육원에서 무료로 제공하는 운영체제 강좌입니다.
+- 웹동네 http://www.webdongne.com/bbs/ 웹 서비스에 대해 소셜 스터디라는 방식의 서비스를 제공합니다.
+- CSS 레이아웃을 배웁시다 http://ko.learnlayout.com/ _"이 사이트에서는 모든 웹 사이트의 레이아웃에 사용되는 CSS의 기초를 다룹니다."_
 
 ### 영어
 - https://www.codeschool.com/ 다양한 프로그래밍 언어와 프레임워크에 대한 유료 강의를 제공합니다. 주로 웹 분야의 강의가 제공됩니다. 몇몇 강의는 무료입니다.
@@ -120,31 +122,25 @@ Responsive Design(반응형 디자인)은 다양한 스크린 사이즈를 하�
 
 ## 개발에 도움이 되는 웹 서비스와 도구들
 
-다음 내용은 [개발에 완전 도움이 되는 웹사이트와 도구들](http://mojosoeun.tistory.com/79)의 내용과 제가 조사한 내용을 한 곳에 모은 것입니다.
+다음 내용은 [개발에 완전 도움이 되는 웹사이트와 도구들](http://mojosoeun.tistory.com/79)의 내용과 제가 조사한 내용을 한 곳에 모은 것입니다. 웹 서비스 분야에 국한되어 있지는 않습니다.
 
-### 정규표현식
-- http://www.regexr.com/ 정규표현식을 테스트하고 다른 사람이 만든 표현식을 사용할 수 있는 서비스
-- http://txt2re.com/index.php3 정규표현식의 패턴을 추천해주는 서비스
-- http://www.regexper.com/ 정규표현식을 시각화해주는 서비스
- 
-### 개발문서
-- http://html5ref.clearboth.org/ HTML5 한글 레퍼런스 (by clearboth)
- 
-### 웹 프론트엔드
-- http://playground.webflow.com/ CSS3를 GUI 환경에서 디자인하는 서비스
-- http://css3maker.com/ CSS3 코드를 생성해주는 웹사이트
-- http://www.google.com/fonts/earlyaccess 구글 폰트 베타, 여기서 나눔고딕 외 여러 종류의 한글 웹폰트를 웹 사이트에 적용할 수 있습니다.
-- http://fortawesome.github.io/Font-Awesome/ 요즘 많이 보이는 오픈소스 픽토그램(글꼴형 아이콘) 서비스
+### 프로젝트 관리 & 코드 공유 
+- http://github.com/
+- http://code.google.com/
+- https://bitbucket.org/
+- http://gitlab.org/ 서비스형 git 관리도구
+- http://gitlab.com/ gitlab의 설치형 버전
 
-### 클라우드 IDE
-- https://www.nitrous.io/ 웹 기반의 IDE
-- https://koding.com/ Go, Python, Node, Ruby, PHP, Docker, Wordpress, Django, Laravel, Android, iOS, HTML5 Web App 등의 개발을 할 수 있는 웹 서비스
-- https://c9.io/ 웹 기반의 IDE
-- http://goorm.io/ 클라우드 코딩 서비스
- 
-### 라이센스
-- http://www.olis.or.kr/ossw/license/license/list.do 오픈소스 라이센스 한글화한 문서
- 
+### 협업과 프로젝트 관리
+- https://trello.com/
+- https://waffle.io/
+- https://asana.com/
+
+### 개발자 특화 채팅 & 커뮤니케이션 서비스
+- https://slack.com/
+- https://gitter.im
+- https://www.hipchat.com/
+
 ### 개발 기획 도구 / 프로토타이핑 / 다이어그램
 - https://ovenapp.io/ "크리에이티브 프로젝트를 위한 세계에서 가장 진보된 온라인 프로토타이핑 툴"
 - https://www.draw.io/ 구글 드라이브에 연동되는 다이어그램 도구
@@ -156,12 +152,28 @@ Responsive Design(반응형 디자인)은 다양한 스크린 사이즈를 하�
 - http://troy.labs.daum.net/ 다음에서 만든 반응형 웹 페이지 테스트 도구 (크롬 개발자 도구로 대체 가능)
 - http://ondras.zarovi.cz/sql/demo/ 웹기반의 데이터베이스 모델링 도구
 
-### 프로젝트 관리 & 코드 공유 
-- http://github.com/
-- http://code.google.com/
-- https://bitbucket.org/
-- http://gitlab.org/ 서비스형 git 관리도구
-- http://gitlab.com/ gitlab의 설치형 버전
+### 웹 프론트엔드
+- http://ko.learnlayout.com/ "이 사이트에서는 모든 웹 사이트의 레이아웃에 사용되는 CSS의 기초를 다룹니다."
+- http://www.google.com/fonts/earlyaccess 구글 폰트 베타, 여기서 나눔고딕 외 여러 종류의 한글 웹폰트를 웹 사이트에 적용할 수 있습니다.
+- http://fortawesome.github.io/Font-Awesome/ 요즘 많이 보이는 오픈소스 픽토그램(글꼴형 아이콘) 서비스
+- http://thenounproject.com/ "Creating, Sharing and Celebrating the World's Visual Language"
+- http://playground.webflow.com/ CSS3를 GUI 환경에서 디자인하는 서비스
+- http://css3maker.com/ CSS3 코드를 생성해주는 웹사이트
+
+
+### 클라우드 IDE
+- https://www.nitrous.io/ 웹 기반의 IDE
+- https://koding.com/ Go, Python, Node, Ruby, PHP, Docker, Wordpress, Django, Laravel, Android, iOS, HTML5 Web App 등의 개발을 할 수 있는 웹 서비스
+- https://c9.io/ 웹 기반의 IDE
+- http://goorm.io/ 클라우드 코딩 서비스
+
+### 정규표현식
+- http://www.regexr.com/ 정규표현식을 테스트하고 다른 사람이 만든 표현식을 사용할 수 있는 서비스
+- http://txt2re.com/index.php3 정규표현식의 패턴을 추천해주는 서비스
+- http://www.regexper.com/ 정규표현식을 시각화해주는 서비스
+
+### 라이센스
+- http://www.olis.or.kr/ossw/license/license/list.do 오픈소스 라이센스 한글화한 문서
 
 ### 코드 테스트 & 공유 도구
 - https://gist.github.com/ 코드 조각 공유
@@ -189,19 +201,20 @@ Responsive Design(반응형 디자인)은 다양한 스크린 사이즈를 하�
 - http://dev.kthcorp.com/ - kth 개발자 블로그
 - http://we.weirdmeetup.com/ - 개발자들의 블로그를 모아서 보여주는 페이지
 
+### 소스 코드 분석
+- https://codeclimate.com/ "Automated code review for Ruby, JS, and PHP" 소스 코드의 품질, 보안성, 코딩 스타일, 적용 범위 등을 자동으로 분석해서 리뷰해주는 서비스. 오픈 소스 프로젝트는 무료로 제공됩니다.
+
 ### 퍼포먼스 튜닝
-- google page speed - https://chrome.google.com/webstore/detail/pagespeed-insights-by-goo/gplegfbjlmmehdoakndmohflojccocli/related
-ngrinder - http://www.nhnopensource.org/ngrinder/
-http://jsperf.com/browse - JavaScript의 퍼포먼스를 최적화하는 방법을 알려준다.
-Percona - https://tools.percona.com/ mysql의 설정과 쿼리 튜닝을 도와주는 웹서비스를 제공, 그 외에 다양한 데이터 베이스 서포트 도구를 제공
+- http://developers.google.com/speed/pagespeed/insights/ "모든 기기에서 웹페이지 속도가 개선됩니다."
+- http://www.nhnopensource.org/ngrinder/ "nGrinder is a platform for stress tests that enables you to execute script creation, test execution, monitoring, and result report generator simultaneously."
+- http://jsperf.com/browse JavaScript의 퍼포먼스를 최적화하는 방법을 알려준다.
+- https://tools.percona.com/ MySQL의 설정과 쿼리 튜닝을 도와주는 웹서비스를 제공, 그 외에 다양한 데이터 베이스 서포트 도구를 제공
  
 ### 그래픽
 - http://pixlr.com/ 온라인 포토샵
-- http://inkscape.org/download/?lang=en 일러스트레이터에 대응하는 백터 그래픽 도구, 어도비 일러스트레이터와 같이 백터를 그래픽을 핸들링 할 수 있는 오픈소스/무료 에플리케이션 잉크스페이스 입니다.
+- http://inkscape.org/download/?lang=en 일러스트레이터에 대응하는 백터 그래픽 도구, 어도비 일러스트레이터와 같이 백터를 그래픽을 핸들링 할 수 있는 오픈소스/무료 에플리케이션 잉크스페이스입니다.
 - http://iconfind.co.kr/ 각종 아이콘 검색 사이트. 각 아이콘에 대한 라이센스가 표기가 잘되어있어 사용하기 편합니다.
 - http://www.alessioatzeni.com/metrize-icons/ 퀄리티 높은 아이콘들을 다양한 포멧으로 무료로 다운로드 받을 수 있습니다.
-- http://thenounproject.com/
-
 
 ### 서버 보안 점검
 - http://www.checktls.com/  보안메일 기능 확인 (메일 서버 통신 로그 제공)
@@ -217,6 +230,7 @@ Percona - https://tools.percona.com/ mysql의 설정과 쿼리 튜닝을 도와�
 - http://fritzing.org/download/ 아두이노 회로의 디자인을 돕는 도구
 
 ### 기타
+- http://juso.monteapps.com/JusoWeb/ 지번주소를 도로명주소로 변환하는 API를 제공하는 서비스
 - http://www.roesler-ac.de/wolfram/hello.htm 언어별로 Hello world를 출력하는 방법을 모아둔 서비스
 - http://www.cheat-sheets.org/ 단축키나 주요 API를 모아둔 사이트
 - http://www.quicklycode.com/cheatsheets 개발과 관련한 cheatsheet, 배경화면등을 공유하는 서비스 
