@@ -102,16 +102,26 @@ Python의 경우 Django 스택을 참고하세요.
 >
 > [Bower : 웹 프론트엔드 패키지 관리자](http://blog.outsider.ne.kr/933)
 
+## Responsive Design
+
+Responsive Design(반응형 디자인)은 다양한 스크린 사이즈를 하나의 웹 사이트 레이아웃으로 대응할 수 있도록 고안된 디자인 기법입니다. 다음 문서를 참조하세요.
+
+> [[RWD] 반응형 웹 디자인 - 개념 잡기](http://mobicon.tistory.com/286)
+
 ## 많이 쓰이는 프론트엔드 프레임워크들
-다음은 최근 많이 쓰이는 오픈소스 프론트엔드 프레임워크 목록입니다. (순서는 제 선호도 순입니다.)
+
+다음은 최근 많이 쓰이는 오픈소스 프론트엔드 프레임워크 목록입니다.
 
 - http://getbootstrap.com/ "Bootstrap is the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web."
-- 
-
-
+- http://semantic-ui.com/ "User Interface | is the vocabulary of the web."
+- http://foundation.zurb.com/ "The most advanced responsive front-end framework in the world."
+- http://purecss.io/ "A set of small, responsive CSS modules that you can use in every web project."
+- http://gumbyframework.com/ "Gumby 2 is an amazing responsive CSS Framework."
 
 ## 개발에 도움이 되는 웹 서비스와 도구들
+
 다음 내용은 [개발에 완전 도움이 되는 웹사이트와 도구들](http://mojosoeun.tistory.com/79)의 내용과 제가 조사한 내용을 한 곳에 모은 것입니다.
+
 ### 정규표현식
 - http://www.regexr.com/ 정규표현식을 테스트하고 다른 사람이 만든 표현식을 사용할 수 있는 서비스
 - http://txt2re.com/index.php3 정규표현식의 패턴을 추천해주는 서비스
@@ -123,6 +133,8 @@ Python의 경우 Django 스택을 참고하세요.
 ### 웹 프론트엔드
 - http://playground.webflow.com/ CSS3를 GUI 환경에서 디자인하는 서비스
 - http://css3maker.com/ CSS3 코드를 생성해주는 웹사이트
+- http://www.google.com/fonts/earlyaccess 구글 폰트 베타, 여기서 나눔고딕 외 여러 종류의 한글 웹폰트를 웹 사이트에 적용할 수 있습니다.
+- http://fortawesome.github.io/Font-Awesome/ 요즘 많이 보이는 오픈소스 픽토그램(글꼴형 아이콘) 서비스
 
 ### 클라우드 IDE
 - https://www.nitrous.io/ 웹 기반의 IDE
@@ -143,7 +155,6 @@ Python의 경우 Django 스택을 참고하세요.
 - http://www.exploratree.org.uk/  마인드매핑을 넘어서 다이어그램 그리기 도구로도 사용할 수 있는 재미있는 서비스
 - http://troy.labs.daum.net/ 다음에서 만든 반응형 웹 페이지 테스트 도구 (크롬 개발자 도구로 대체 가능)
 - http://ondras.zarovi.cz/sql/demo/ 웹기반의 데이터베이스 모델링 도구
-
 
 ### 프로젝트 관리 & 코드 공유 
 - http://github.com/
@@ -199,21 +210,20 @@ Percona - https://tools.percona.com/ mysql의 설정과 쿼리 튜닝을 도와�
 - http://labs.securitycompass.com/exploit-me/ 파이어폭스 플러그인으로 제공되는 XSS, SQL Injection 테스팅 도구
 
 ### 전자공학
-- http://www.docircuits.com/ - 전자회로를 드로잉하고 시뮬레이션 할 수 있는 온라인 기반의 도구 (제한적 무료) 
-- https://www.circuitlab.com/ - 전자회로를 드로잉하고 시뮬레이션 할 수 있는 온라인 기반의 도구 (유료)
-- http://www.cadsoftusa.com/ - 전자회로를 설계하고 PCB를 드로잉 할 수 있는 도구(제한적 무료)
-- http://www.kicad-pcb.org/ - 전자회로를 설계하고 PCB를 아트웤 할 수 있는 C++기반 도구 (무료)
-- http://fritzing.org/download/ - 아두이노 회로의 디자인을 돕는 도구
+- http://www.docircuits.com/ 전자회로를 드로잉하고 시뮬레이션 할 수 있는 온라인 기반의 도구 (제한적 무료) 
+- https://www.circuitlab.com/ 전자회로를 드로잉하고 시뮬레이션 할 수 있는 온라인 기반의 도구 (유료)
+- http://www.cadsoftusa.com/ 전자회로를 설계하고 PCB를 드로잉 할 수 있는 도구(제한적 무료)
+- http://www.kicad-pcb.org/ 전자회로를 설계하고 PCB를 아트웤 할 수 있는 C++기반 도구 (무료)
+- http://fritzing.org/download/ 아두이노 회로의 디자인을 돕는 도구
 
 ### 기타
-- http://www.roesler-ac.de/wolfram/hello.htm - 언어별로 Hello world를 출력하는 방법을 모아둔 서비스
-- http://www.cheat-sheets.org/ - 단축키나 주요 API를 모아둔 사이트
-- http://www.quicklycode.com/cheatsheets - 개발과 관련한 cheatsheet, 배경화면등을 공유하는 서비스 
-- http://www.addedbytes.com/cheat-sheets/ - 치트시트
-- http://fontawesome.info/  - Font Awesome Icon이 적용된 사이트들을 모아 놓은 웹서비스
-- https://infogr.am/ -무료인포그래픽 툴
-- https://www.hackerrank.com/x/codepair - 코딩실력확인 할 수 있는 사이트(개발자 기술면접을 위한)
-- http://opentutorials.org/module/516/5369  -기초자바 공부할수 있는 사이트
-- http://www.slideshare.net/agebreak/0119-ver-2013 - 기술면접시 나오는 문제들 정리
-- http://www.slideshare.net/rockdoli/frends-meetup?from_search=5 -초급개발자들을 위한 슬라이드
-- http://theonion.egloos.com/5752918 -코딩면접관련 경험담
+- http://www.roesler-ac.de/wolfram/hello.htm 언어별로 Hello world를 출력하는 방법을 모아둔 서비스
+- http://www.cheat-sheets.org/ 단축키나 주요 API를 모아둔 사이트
+- http://www.quicklycode.com/cheatsheets 개발과 관련한 cheatsheet, 배경화면등을 공유하는 서비스 
+- http://www.addedbytes.com/cheat-sheets/ 치트 시트
+- http://fontawesome.info/ Font Awesome Icon이 적용된 사이트들을 모아 놓은 웹서비스
+- https://infogr.am/ 무료인포그래픽 툴
+- https://www.hackerrank.com/x/codepair 코딩실력확인 할 수 있는 사이트(개발자 기술면접을 위한)
+- http://www.slideshare.net/agebreak/0119-ver-2013 기술면접시 나오는 문제들 정리
+- http://www.slideshare.net/rockdoli/frends-meetup?from_search=5 초급개발자들을 위한 슬라이드
+- http://theonion.egloos.com/5752918 코딩면접관련 경험담
